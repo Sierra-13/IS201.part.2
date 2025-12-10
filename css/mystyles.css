@@ -1,0 +1,12 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgba(128, 0, 128, 0.307);
+h1, h2, h3, h4, h5, h6, p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+a{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.Gfont{
+    font-family: Georgia, 'Times New Roman', Times, serif !important;
+}
